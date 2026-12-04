@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundamentos do HTML5</title>
+    <meta name="description" content="Exemplos introdutórios de HTML5.">
+    <link rel="icon" href="assets/favicon.ico">
+    <!-- CSS somente nesta página inicial, para organizar o material de consulta. -->
+    <style>
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { margin: 0; background: #eef2f7; color: #233247; font-family: Arial, Helvetica, sans-serif; line-height: 1.65; }
+        body > header { background: linear-gradient(120deg, #142c47, #274d70); color: white; padding: 48px max(24px, calc((100% - 1040px) / 2)); border-bottom: 5px solid #e58b43; }
+        header h1 { margin: 0 0 12px; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2; }
+        header p { margin: 5px 0; color: #e5edf6; }
+        body > nav, main { max-width: 1040px; margin: 26px auto; width: calc(100% - 32px); }
+        body > nav { background: white; border: 1px solid #dbe3ec; border-radius: 12px; padding: 24px 28px; }
+        nav h2 { margin-top: 0; }
+        nav ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(235px, 1fr)); gap: 10px 28px; padding-left: 28px; margin-bottom: 0; }
+        a { color: #155a91; text-underline-offset: 3px; }
+        a:hover { color: #a44b11; }
+        a:focus-visible, input:focus-visible, select:focus-visible, button:focus-visible { outline: 3px solid #b65b16; outline-offset: 3px; }
+        main > section { background: white; border: 1px solid #dbe3ec; border-radius: 12px; padding: 26px 28px; margin-bottom: 20px; scroll-margin-top: 20px; box-shadow: 0 3px 12px #142c4708; }
+        main > section > h2 { margin: 0 0 8px; color: #183b5b; font-size: 1.5rem; border-bottom: 1px solid #e5eaf0; padding-bottom: 12px; }
+        main > section > p:first-of-type { color: #526477; font-size: .92rem; }
+        main > section > p:first-of-type a { display: inline-block; background: #eaf2fa; padding: 4px 10px; border-radius: 5px; font-weight: bold; }
+        main > section > p:last-child { border-top: 1px solid #e5eaf0; padding-top: 14px; margin-bottom: 0; font-size: .9rem; }
+        img, video { max-width: 100%; height: auto; border-radius: 6px; }
+        audio { max-width: 100%; }
+        table { border-collapse: collapse; width: 100%; max-width: 480px; }
+        caption { text-align: left; padding: 8px 0; font-weight: bold; }
+        th, td { padding: 10px 14px; text-align: left; border: 1px solid #dbe3ec; }
+        th { background: #eaf2fa; }
+        form { background: #f5f8fb; border: 1px solid #dbe3ec; padding: 18px; border-radius: 8px; max-width: 480px; }
+        form p { margin: 0 0 14px; }
+        label { display: block; font-weight: bold; margin-bottom: 4px; }
+        input, select { width: 100%; padding: 10px; font: inherit; border: 1px solid #aab9c9; border-radius: 5px; background: white; color: #233247; }
+        button { background: #244c70; color: white; border: 0; padding: 10px 18px; border-radius: 5px; font: inherit; cursor: pointer; }
+        button:hover { background: #142c47; }
+        article, aside { background: #f5f8fb; padding: 14px 18px; border-left: 4px solid #7b9ab6; margin: 12px 0; }
+        body > footer { background: #142c47; color: #e5edf6; text-align: center; padding: 24px; font-size: .9rem; }
+        @media (max-width: 540px) { body > header { padding: 32px 20px; } body > nav, main > section { padding: 18px; } nav ol { grid-template-columns: 1fr; } }
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    </style>
+</head>
+<body>
+<header id="inicio">
+    <h1>Fundamentos do HTML5</h1>
+    <p>Professor Rodrigo Moreira dos Santos</p>
+    <p>Objetivo: aprender a estruturar uma primeira página web.</p>
+</header>
+<nav aria-label="Conteúdo da aula">
+    <h2>Conteúdo da aula</h2>
+    <ol>
+        <li><a href="#sec1">Estrutura básica</a></li>
+        <li><a href="#sec2">Seção Head</a></li>
+        <li><a href="#sec3">Head da pizzaria Bella Italia</a></li>
+        <li><a href="#sec4">Formatação de textos e listas</a></li>
+        <li><a href="#sec5">Links e imagens</a></li>
+        <li><a href="#sec6">Tabelas</a></li>
+        <li><a href="#sec7">Formulários</a></li>
+        <li><a href="#sec8">Áudio e vídeo</a></li>
+        <li><a href="#sec9">Estrutura semântica</a></li>
+    </ol>
+</nav>
+<main>
+    <section id="sec1">
+        <h2>01. Estrutura básica</h2>
+        <p>Slides 08. <a href="exemplos/01-estrutura-basica.html">Abrir exemplo individual</a>.</p>
+<h3>Olá, mundo!</h3>
+<p>Minha primeira página HTML.</p>
+        <p><a href="#inicio">Voltar ao início</a></p>
+    </section>
+    <section id="sec2">
+        <h2>02. Seção Head</h2>
+        <p>Slides 10. <a href="exemplos/02-secao-head.html">Abrir exemplo individual</a>.</p>
+<h3>Minha Primeira Página</h3>
+<p>Observe o título e o ícone na aba do navegador.</p>
+        <p><a href="#inicio">Voltar ao início</a></p>
+    </section>
+    <section id="sec3">
+        <h2>03. Head da pizzaria Bella Italia</h2>
+        <p>Slides 12. <a href="exemplos/03-head-pizzaria.html">Abrir exemplo individual</a>.</p>
+<h3>Bella Italia Pizzaria</h3>
+<p>Pizzas artesanais no forno a lenha.</p>
+        <p><a href="#inicio">Voltar ao início</a></p>
+    </section>
+    <section id="sec4">
+        <h2>04. Formatação de textos e listas</h2>
+        <p>Slides 13 e 14. <a href="exemplos/04-formatacao-textos-listas.html">Abrir exemplo individual</a>.</p>
+<h4>Meu Título Principal</h4>
+<p>Este é um parágrafo com texto <strong>importante em negrito</strong> e termo <em>enfatizado em itálico</em>.</p>
+<h4>Lista não ordenada</h4>
+<ul>
+    <li>Item de lista não ordenada 1</li>
+    <li>Item de lista não ordenada 2</li>
+</ul>
+<h4>Lista ordenada</h4>
+<ol>
+    <li>Abrir o VS Code</li>
+    <li>Criar um arquivo HTML</li>
+</ol>
+        <p><a href="#inicio">Voltar ao início</a></p>
+    </section>
+    <section id="sec5">
+        <h2>05. Links e imagens</h2>
+        <p>Slides 15 e 16. <a href="exemplos/05-links-imagens.html">Abrir exemplo individual</a>.</p>
+<h3>Links e imagens</h3>
+<p><a href="https://google.com">Visite o Google</a></p>
+<img src="assets/paisagem.jpg" alt="Ilustração de uma paisagem com montanhas" width="320">
+        <p><a href="#inicio">Voltar ao início</a></p>
+    </section>
+    <section id="sec6">
+        <h2>06. Tabelas</h2>
+        <p>Slides 17 e 19. <a href="exemplos/06-tabelas.html">Abrir exemplo individual</a>.</p>
+<h3>Tabelas</h3>
+<table>
+    <caption>Exemplo de dados</caption>
+    <thead><tr><th scope="col">Produto</th><th scope="col">Preço</th></tr></thead>
+    <tbody><tr><td>Pizza</td><td>R$ 40,00</td></tr><tr><td>Suco</td><td>R$ 8,00</td></tr></tbody>
+</table>
+        <p><a href="#inicio">Voltar ao início</a></p>
+    </section>
+    <section id="sec7">
+        <h2>07. Formulários</h2>
+        <p>Slides 17 e 18. <a href="exemplos/07-formularios.html">Abrir exemplo individual</a>.</p>
+<h3>Formulário de contato</h3>
+<!-- Formulário didático: não possui servidor para receber dados. -->
+<form action="#" method="get">
+    <p><label for="nome">Nome:</label>
+    <input id="nome" type="text" placeholder="Digite seu nome" required></p>
+    <p><label for="email">E-mail:</label>
+    <input id="email" type="email" placeholder="seu@email.com" required></p>
+    <p><label for="assunto">Assunto:</label>
+    <select id="assunto"><option>Contato</option><option>Dúvida</option></select></p>
+    <button type="submit">Enviar Contato</button>
+</form>
+<p>Use dados fictícios. O botão apenas aciona a validação do navegador e recarrega a página; nenhum dado é armazenado pela aplicação.</p>
+        <p><a href="#inicio">Voltar ao início</a></p>
+    </section>
+    <section id="sec8">
+        <h2>08. Áudio e vídeo</h2>
+        <p>Slides 17 e 19. <a href="exemplos/08-audio-video.html">Abrir exemplo individual</a>.</p>
+<h3>Mídia nativa</h3>
+<h3>Áudio</h3>
+<audio src="assets/audio.wav" controls></audio>
+<h3>Vídeo</h3>
+<video src="assets/video.mp4" controls width="320"></video>
+        <p><a href="#inicio">Voltar ao início</a></p>
+    </section>
+    <section id="sec9">
+        <h2>09. Estrutura semântica</h2>
+        <p>Slides 20 a 23. <a href="exemplos/09-estrutura-semantica.html">Abrir exemplo individual</a>.</p>
+<article><h3>Exemplo de artigo</h3><section><h4>Seção temática</h4><p>Conteúdo da seção.</p></section></article>
+<aside><h3>Conteúdo relacionado</h3><p>Informação complementar.</p></aside>
+<p>O cabeçalho, a navegação, o conteúdo principal e o rodapé desta própria página demonstram as demais tags semânticas.</p>
+        <p><a href="#inicio">Voltar ao início</a></p>
+    </section>
+</main>
+<footer><p>Material de estudo de HTML5. Professor Rodrigo Moreira dos Santos.</p></footer>
+</body>
+</html>
