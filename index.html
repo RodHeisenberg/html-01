@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundamentos do HTML5</title>
+    <meta name="description" content="Exemplos introdutórios de HTML5.">
+    <link rel="icon" href="assets/favicon.ico">
+</head>
+<body>
+<header id="inicio">
+    <h1>Fundamentos do HTML5</h1>
+    <p>Professor Rodrigo Moreira dos Santos</p>
+    <p>Objetivo: aprender a estruturar uma primeira página web.</p>
+</header>
+<nav aria-label="Conteúdo da aula">
+    <h2>Conteúdo da aula</h2>
+    <ol>
+        <li><a href="#sec1">Estrutura básica</a></li>
+        <li><a href="#sec2">Seção Head</a></li>
+        <li><a href="#sec3">Head da pizzaria Bella Italia</a></li>
+        <li><a href="#sec4">Formatação de textos e listas</a></li>
+        <li><a href="#sec5">Links e imagens</a></li>
+        <li><a href="#sec6">Tabelas</a></li>
+        <li><a href="#sec7">Formulários</a></li>
+        <li><a href="#sec8">Áudio e vídeo</a></li>
+        <li><a href="#sec9">Estrutura semântica</a></li>
+    </ol>
+</nav>
+<main>
+    <section id="sec1">
+        <h2>01. Estrutura básica</h2>
+        <p>Slides 08. <a href="exemplos/01-estrutura-basica.html">Abrir exemplo individual</a>.</p>
+<h3>Olá, mundo!</h3>
+<p>Minha primeira página HTML.</p>
+        <p><a href="#inicio">Voltar ao início</a></p>
+    </section>
+    <section id="sec2">
+        <h2>02. Seção Head</h2>
+        <p>Slides 10. <a href="exemplos/02-secao-head.html">Abrir exemplo individual</a>.</p>
+<h3>Minha Primeira Página</h3>
+<p>Observe o título e o ícone na aba do navegador.</p>
+        <p><a href="#inicio">Voltar ao início</a></p>
+    </section>
+    <section id="sec3">
+        <h2>03. Head da pizzaria Bella Italia</h2>
+        <p>Slides 12. <a href="exemplos/03-head-pizzaria.html">Abrir exemplo individual</a>.</p>
+<h3>Bella Italia Pizzaria</h3>
+<p>Pizzas artesanais no forno a lenha.</p>
+        <p><a href="#inicio">Voltar ao início</a></p>
+    </section>
+    <section id="sec4">
+        <h2>04. Formatação de textos e listas</h2>
+        <p>Slides 13 e 14. <a href="exemplos/04-formatacao-textos-listas.html">Abrir exemplo individual</a>.</p>
+<h4>Meu Título Principal</h4>
+<p>Este é um parágrafo com texto <strong>importante em negrito</strong> e termo <em>enfatizado em itálico</em>.</p>
+<h4>Lista não ordenada</h4>
+<ul>
+    <li>Item de lista não ordenada 1</li>
+    <li>Item de lista não ordenada 2</li>
+</ul>
+<h4>Lista ordenada</h4>
+<ol>
+    <li>Abrir o VS Code</li>
+    <li>Criar um arquivo HTML</li>
+</ol>
+        <p><a href="#inicio">Voltar ao início</a></p>
+    </section>
+    <section id="sec5">
+        <h2>05. Links e imagens</h2>
+        <p>Slides 15 e 16. <a href="exemplos/05-links-imagens.html">Abrir exemplo individual</a>.</p>
+<h3>Links e imagens</h3>
+<p><a href="https://google.com">Visite o Google</a></p>
+<img src="assets/paisagem.jpg" alt="Ilustração de uma paisagem com montanhas" width="320">
+        <p><a href="#inicio">Voltar ao início</a></p>
+    </section>
+    <section id="sec6">
+        <h2>06. Tabelas</h2>
+        <p>Slides 17 e 19. <a href="exemplos/06-tabelas.html">Abrir exemplo individual</a>.</p>
+<h3>Tabelas</h3>
+<table>
+    <caption>Exemplo de dados</caption>
+    <thead><tr><th scope="col">Produto</th><th scope="col">Preço</th></tr></thead>
+    <tbody><tr><td>Pizza</td><td>R$ 40,00</td></tr><tr><td>Suco</td><td>R$ 8,00</td></tr></tbody>
+</table>
+        <p><a href="#inicio">Voltar ao início</a></p>
+    </section>
+    <section id="sec7">
+        <h2>07. Formulários</h2>
+        <p>Slides 17 e 18. <a href="exemplos/07-formularios.html">Abrir exemplo individual</a>.</p>
+<h3>Formulário de contato</h3>
+<!-- Formulário didático: não possui servidor para receber dados. -->
+<form action="#" method="get">
+    <p><label for="nome">Nome:</label>
+    <input id="nome" type="text" placeholder="Digite seu nome" required></p>
+    <p><label for="email">E-mail:</label>
+    <input id="email" type="email" placeholder="seu@email.com" required></p>
+    <p><label for="assunto">Assunto:</label>
+    <select id="assunto"><option>Contato</option><option>Dúvida</option></select></p>
+    <button type="submit">Enviar Contato</button>
+</form>
+<p>Use dados fictícios. O botão apenas aciona a validação do navegador e recarrega a página; nenhum dado é armazenado pela aplicação.</p>
+        <p><a href="#inicio">Voltar ao início</a></p>
+    </section>
+    <section id="sec8">
+        <h2>08. Áudio e vídeo</h2>
+        <p>Slides 17 e 19. <a href="exemplos/08-audio-video.html">Abrir exemplo individual</a>.</p>
+<h3>Mídia nativa</h3>
+<h3>Áudio</h3>
+<audio src="assets/audio.wav" controls></audio>
+<h3>Vídeo</h3>
+<video src="assets/video.mp4" controls width="320"></video>
+        <p><a href="#inicio">Voltar ao início</a></p>
+    </section>
+    <section id="sec9">
+        <h2>09. Estrutura semântica</h2>
+        <p>Slides 20 a 23. <a href="exemplos/09-estrutura-semantica.html">Abrir exemplo individual</a>.</p>
+<article><h3>Exemplo de artigo</h3><section><h4>Seção temática</h4><p>Conteúdo da seção.</p></section></article>
+<aside><h3>Conteúdo relacionado</h3><p>Informação complementar.</p></aside>
+<p>O cabeçalho, a navegação, o conteúdo principal e o rodapé desta própria página demonstram as demais tags semânticas.</p>
+        <p><a href="#inicio">Voltar ao início</a></p>
+    </section>
+</main>
+<footer><p>Material de estudo de HTML5. Professor Rodrigo Moreira dos Santos.</p></footer>
+</body>
+</html>

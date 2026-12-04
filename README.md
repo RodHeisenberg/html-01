@@ -17,20 +17,25 @@ HTML é uma linguagem de marcação: organiza o conteúdo. CSS define a aparênc
 5. Abra a pasta extraída no VS Code, escolha um exemplo e abra o arquivo HTML no navegador.
 6. Experimente modificar o código, salve com Ctrl + S e atualize o navegador. Alterar arquivos locais não atualiza automaticamente o seu fork.
 
+## Página inicial
+
+Abra `index.html` no navegador para visualizar todos os assuntos em uma única página. Cada seção possui um link para seu exemplo individual. No VS Code, abra o mesmo arquivo para estudar a estrutura completa.
+
 ## Exemplos da aula
 
-| Slide | Arquivo | O que aprender |
+| Slides | Arquivo | Conteúdo |
 | --- | --- | --- |
-| 08 | [Estrutura](exemplos/01-estrutura.html) | Documento básico |
-| 10 | [Head](exemplos/02-head.html) | Título, metadados e referências |
-| 12 | [Head da pizzaria](exemplos/03-head-pizzaria.html) | Configuração de uma página |
-| 14 | [Textos e listas](exemplos/04-textos-listas.html) | Títulos, parágrafos e listas |
-| 16 | [Links e imagens](exemplos/05-links-imagens.html) | href, src e alt |
-| 18 | [Formulário](exemplos/06-formulario.html) | Campos e botão |
-| 19 | [Dados e interação](exemplos/07-dados-interacao.html) | Tabela, formulário e vídeo |
-| 22 | [Semântica](exemplos/08-semantica.html) | Organização do conteúdo |
+| 08 | [01-estrutura-basica.html](exemplos/01-estrutura-basica.html) | Estrutura básica |
+| 10 | [02-secao-head.html](exemplos/02-secao-head.html) | Seção Head |
+| 12 | [03-head-pizzaria.html](exemplos/03-head-pizzaria.html) | Head da pizzaria Bella Italia |
+| 13 e 14 | [04-formatacao-textos-listas.html](exemplos/04-formatacao-textos-listas.html) | Formatação de textos e listas |
+| 15 e 16 | [05-links-imagens.html](exemplos/05-links-imagens.html) | Links e imagens |
+| 17 e 19 | [06-tabelas.html](exemplos/06-tabelas.html) | Tabelas |
+| 17 e 18 | [07-formularios.html](exemplos/07-formularios.html) | Formulários |
+| 17 e 19 | [08-audio-video.html](exemplos/08-audio-video.html) | Áudio e vídeo |
+| 20 a 23 | [09-estrutura-semantica.html](exemplos/09-estrutura-semantica.html) | Estrutura semântica |
 
-Os trechos dos slides foram envolvidos em documentos HTML completos para abrir diretamente no navegador. Os arquivos CSS são apenas referências vazias de conteúdo visual, pois estilização não é o foco. A imagem, os ícones e o vídeo são recursos ilustrativos locais. O formulário do slide 18 não envia dados: a rota /enviar não existe sem um servidor. Não utilize dados pessoais reais nos testes.
+Os exemplos são adaptações dos trechos dos slides para documentos completos. Não há CSS nem JavaScript. As referências a folhas de estilo dos slides 10 e 12 foram retiradas para manter o foco em HTML. A pasta `assets` contém apenas recursos de mídia locais. O formulário foi adaptado para demonstrar validação nativa sem servidor; use dados fictícios. A aparência é a padrão do navegador. A página inicial demonstra os elementos em conjunto, sem resolver a atividade final.
 
 ## Anatomia de um elemento
 
@@ -49,7 +54,7 @@ Os trechos dos slides foram envolvidos em documentos HTML completos para abrir d
 | `<head>` | Configurações e metadados. |
 | `<meta>` | Informações como charset, descrição e viewport. |
 | `<title>` | Título da aba do navegador. |
-| `<link>` | Referência a recursos externos, como CSS e favicon. |
+| `<link>` | Referência a recursos externos, como favicon. |
 | `<body>` | Conteúdo da página. |
 | `<h1>` a `<h6>` | Níveis de títulos, do mais importante ao menos importante. |
 | `<p>` | Parágrafo. |

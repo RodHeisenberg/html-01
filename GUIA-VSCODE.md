@@ -18,7 +18,7 @@ Abra Extensions (Ctrl + Shift + X), procure **Portuguese (Brazil) Language Pack*
 
 ## 3. Abrir os exemplos
 
-Faça o fork e baixe o ZIP conforme o README. Extraia a pasta. No VS Code, escolha File > Open Folder (Arquivo > Abrir Pasta), selecione a pasta extraída e confirme. No Explorer (Ctrl + Shift + E), abra a pasta exemplos e clique em 01-estrutura.html.
+Faça o fork e baixe o ZIP conforme o README. Extraia a pasta. No VS Code, escolha File > Open Folder (Arquivo > Abrir Pasta), selecione a pasta extraída e confirme. No Explorer (Ctrl + Shift + E), abra primeiro `index.html` na raiz; depois abra a pasta exemplos e clique em 01-estrutura-basica.html.
 
 ## 4. Criar seu primeiro arquivo
 
